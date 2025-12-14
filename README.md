@@ -13,17 +13,11 @@ bun install
 
 #### HOW TO USE
 this package is meant to be used with near-kit and asummes you have a basic undersatding of how to use.
-this package only exports a type ```greetContractType``` for a greeting contract.
+this package exports a type ```refExchangeContractType``` for ref exchange contract.
 
 import
 ```js
-import type { greetContractType } from '@sleet-js/greeting-contract-type-for-near-kit';
-```
-
-use with your near kit client set up
-```js
-const hello_greeting_contract = near.contract<greetContractType>(hello_contractId_for_network);
-const get_greeting_view = await hello_greeting_contract.view.get_greeting();
+import type { refExchangeContractType } from '@sleet-js/ref-exchange-contract-type-for-near-kit';
 ```
 
 

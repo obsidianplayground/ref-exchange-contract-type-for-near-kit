@@ -152,3 +152,6 @@ export type refExchangeContractType = Contract<{
     claim_lostfound: (args: { token_id: ValidAccountId }) => Promise<FinalExecutionOutcome>
   }
 }>
+// ================================================
+export const ref_mainnet_contractId_const = "v2.ref-finance.near"
+export const ref_testnet_contractId_const = "ref-finance-101.testnet"
