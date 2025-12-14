@@ -4,7 +4,7 @@
 export type AccountId = string;
 export type ValidAccountId = string;
 export type U128 = string;
-export type U64 = string;
+export type U64 = number;
 export type U256 = string;
 
 export type RunningState = "Running" | "Paused";
