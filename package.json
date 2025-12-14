@@ -1,5 +1,5 @@
 {
-  "name": "@sleet-js/greeting-contract-type-for-near-kit",
+  "name": "@sleet-js/ref-exchange-contract-type-for-near-kit",
   "module": "index.ts",
   "version": "0.0.1",
   "repository": {

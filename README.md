@@ -1,6 +1,5 @@
-# greeting-contract-type-for-near-kit
-typed hello/greeting contract that can be used with near-kit
-
+# ref-exchange-contract-type-for-near-kit
+typed rhea/ref exchange contract that can be used with near-kit
 
 ---
 
