@@ -7,6 +7,11 @@ typed rhea/ref exchange contract that can be used with near-kit
 
 ```bash
 bun install
+bun run index.ts
+bun build index.ts
+bun publish --dry-run
+bunx npm login
+bun publish --access public
 ```
 
 ---
